@@ -3,7 +3,7 @@
 
 package:
   name: r-shinytest
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 441d591a6007f5e6849d2f7c475e839f401764639e25ec0b3fcf0116778c2c41
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
